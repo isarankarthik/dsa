@@ -1,4 +1,4 @@
-package JavaImplementation.SearchingAndSorting;
+package JavaImplementation.SearchingAndSorting.Searching;
 
 public class BinarySearch {
     public static int findElementUsingBinarySearch(int[] nums, int target)

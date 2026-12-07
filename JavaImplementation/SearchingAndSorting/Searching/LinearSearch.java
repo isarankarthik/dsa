@@ -1,4 +1,4 @@
-package JavaImplementation.SearchingAndSorting;
+package JavaImplementation.SearchingAndSorting.Searching;
 
 public class LinearSearch {
     public static int performLinearSearch(int[] nums, int target)
